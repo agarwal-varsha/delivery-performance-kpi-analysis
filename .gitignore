@@ -1,0 +1,5 @@
+# Raw Kaggle files and the database are not committed: download them yourself (see README)
+data/*.csv
+olist.db
+.ipynb_checkpoints/
+__pycache__/
