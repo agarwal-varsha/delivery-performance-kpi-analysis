@@ -2,7 +2,7 @@
 
 **Business question:** How often do orders arrive later than promised? Where and when does it happen? And does lateness hurt customer reviews?
 
-This is the kind of recurring KPI report an operations analyst owns. I checked data quality, built one clean table with SQL joins, calculated the KPIs, cross-checked them in Excel and wrote a one-page memo for a manager.
+This is the kind of recurring KPI report an operations analyst owns. I checked data quality, built one clean table with SQL joins, calculated the KPIs, cross-checked them in Excel, charted them in Python and wrote a one-page memo for a manager.
 
 *Built with LLM assistance (Claude). I ran, checked and can explain every step.*
 
@@ -58,7 +58,6 @@ The recommendations are in the one-page [manager memo](memo.md).
 | `run_sql.py` | Runs a SQL file, prints the results and saves them to `outputs/` |
 | `make_charts.py` | Draws the charts above |
 | `excel/kpi_check.xlsx` | Excel cross-check: late % by state with COUNTIF/COUNTIFS and XLOOKUP, compared with the SQL result (all differences 0) |
-| `POWER_BI_GUIDE.md` | How the Power BI dashboard is built (measures in DAX) |
 | `memo.md` | One-page findings and recommendations for a manager |
 
 ## How to run
