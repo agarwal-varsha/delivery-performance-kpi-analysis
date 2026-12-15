@@ -30,7 +30,7 @@ for statement in sql_file.read_text().split(';'):
         con.commit()
 
 if sql_file.stem.startswith('02'):
-    # Export the clean table for Excel and Power BI
+    # Export the clean table for the Excel cross-check
     pd.read_sql('SELECT * FROM delivered_orders', con).to_csv('outputs/delivered_orders.csv', index=False)
     print('\nSaved outputs/delivered_orders.csv')
 con.close()
